@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.0](https://github.com/CloudAstro/terraform-azurerm-route-table/compare/v1.0.0...v1.1.0) (2026-06-22)
+
+
+### Features
+
+* update tf and provider version ([a06960f](https://github.com/CloudAstro/terraform-azurerm-route-table/commit/a06960f370885294be981bcc05574069e132b75b))
+
 ## 1.0.0 (2025-05-06)
 
 
